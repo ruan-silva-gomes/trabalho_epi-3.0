@@ -20,6 +20,23 @@
     /* Ajuste leve para cards */
 }
 
+/* Dark Mode Theme */
+html[data-theme="dark"],
+[data-theme="dark"] {
+    --primary: #E30613;
+    --primary-dark: #bf040f;
+    --primary-light: rgba(227, 6, 19, 0.15);
+    --secondary: #f3f4f6;
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --bg-body: #111827;
+    --bg-card: #1f2937;
+    --border: #374151;
+    --success: #10B981;
+    --danger: #EF4444;
+    --radius: 12px;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -926,4 +943,24 @@ body {
     animation: fadeInUpContent 0.8s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
     animation-delay: 0.1s;
     /* Pequeno atraso para começar depois da sidebar */
+}
+
+/* ========================================= 
+   DARK MODE OVERRIDES
+   ========================================= */
+
+html[data-theme="dark"] .gallery-item {
+    background: var(--bg-card);
+    border-color: var(--border);
+}
+
+html[data-theme="dark"] .modal-overlay {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+html[data-theme="dark"] .modal-content {
+    background: var(--bg-card);
+    color: var(--text-main);
+    border-color: var(--border);
+}
 }

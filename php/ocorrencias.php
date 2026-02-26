@@ -10,6 +10,7 @@ require_once __DIR__ . '/../config/auth.php'; ?>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EPI Guard | Nova Ocorrência</title>
+    <script src="../js/theme.js"></script>
     <link rel="stylesheet" href="../css/Ocorrencia.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -90,7 +91,7 @@ require_once __DIR__ . '/../config/auth.php'; ?>
             <div class="instructor-card" id="instructorCard">
                 <div style="margin-bottom: 20px;">
                     <h3>João Silva</h3>
-                    <p style="color: #64748B; font-size: 13px;">ID: 9821-BR</p>
+                    <p style="color: var(--text-muted); font-size: 13px;">ID: 9821-BR</p>
                 </div>
                 <div class="detail-row">
                     <span class="detail-label">Cargo</span>
@@ -123,7 +124,7 @@ require_once __DIR__ . '/../config/auth.php'; ?>
                 <div class="form-group">
                     <label class="form-label">Motivo Principal</label>
                     <input type="text" class="form-input" id="reasonInput" value="..." readonly
-                        style="color: var(--primary); font-weight: 700; background: #FEF2F2; border-color: #FCA5A5;">
+                        style="color: var(--primary); font-weight: 700; background: var(--primary-light); border-color: #FCA5A5;">
                 </div>
 
                 <div class="form-group">

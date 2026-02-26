@@ -18,7 +18,8 @@ $iniciais = strtoupper(substr($nomeUsuario, 0, 2));
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EPI Guard | Controle de Sala</title>
-    <link rel="stylesheet" href="../css/controleSala.css">
+    <script src="../js/theme.js"></script>
+    <link rel="stylesheet" href="../css/ControleSala.css">
     <script src="https://unpkg.com/lucide@latest"></script>
 
 
@@ -91,13 +92,13 @@ $iniciais = strtoupper(substr($nomeUsuario, 0, 2));
             <div class="instructor-card" id="instructorCard">
                 <div style="margin-bottom: 20px;">
                     <h3><?php echo htmlspecialchars($nomeUsuario); ?></h3>
-                    <p style="color: #64748B; font-size: 13px;">ID: <?php echo $_SESSION['usuario_id'] ?? '0000'; ?></p>
+                    <p style="color: var(--text-muted); font-size: 13px;">ID: <?php echo $_SESSION['usuario_id'] ?? '0000'; ?></p>
                 </div>
                 <div class="detail-row">
                     <span class="detail-label">Status:</span>
-                    <span class="detail-value" style="color:green; font-weight:bold;">Online</span>
+                    <span class="detail-value" style="color: var(--success); font-weight:bold;">Online</span>
                 </div>
-                <hr style="margin: 15px 0; border:0; border-top:1px solid #eee;">
+                <hr style="margin: 15px 0; border:0; border-top:1px solid var(--border);">
                 <button class="btn-close-card" style="width:100%; padding:8px;"
                     onclick="location.href='../php/logout.php'">Sair</button>
             </div>
@@ -121,7 +122,7 @@ $iniciais = strtoupper(substr($nomeUsuario, 0, 2));
                 </div>
 
                 <div class="student-list" id="studentList">
-                    <p style="text-align:center; padding: 20px; color: #666;">Carregando alunos...</p>
+                    <p style="text-align:center; padding: 20px; color: var(--text-muted);">Carregando alunos...</p>
                 </div>
 
             </div>
@@ -134,18 +135,18 @@ $iniciais = strtoupper(substr($nomeUsuario, 0, 2));
             <div class="modal-header">
                 <div>
                     <h2 id="modalName" style="margin:0; font-size:18px;">Nome do Aluno</h2>
-                    <small id="modalCourse" style="color:#666;">Curso...</small>
+                    <small id="modalCourse" style="color: var(--text-muted);">Curso...</small>
                 </div>
                 <button class="close-btn" onclick="closeModal()">✕</button>
             </div>
 
             <div style="padding: 20px;">
-                <h4 style="margin-bottom: 10px; color: #333;">Checklist de EPIs:</h4>
+                <h4 style="margin-bottom: 10px; color: var(--text-main);">Checklist de EPIs:</h4>
                 <div id="modalEpiList" class="epi-list">
                 </div>
             </div>
 
-            <div id="modalFooterActions" style="padding: 20px; border-top: 1px solid #eee;">
+            <div id="modalFooterActions" style="padding: 20px; border-top: 1px solid var(--border);">
             </div>
         </div>
     </div>

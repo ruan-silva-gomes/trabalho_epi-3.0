@@ -24,6 +24,26 @@
             --radius: 16px;
         }
 
+        /* Dark Mode Theme */
+        html[data-theme="dark"],
+        [data-theme="dark"] {
+            --primary: #E30613;
+            --primary-dark: #bf040f;
+            --primary-light: rgba(227, 6, 19, 0.15);
+            --secondary: #f3f4f6;
+            --text-main: #f3f4f6;
+            --text-muted: #9ca3af;
+            --bg-body: #111827;
+            --bg-card: #1f2937;
+            --bg-white: #2d3748;
+            --success: #10B981;
+            --danger: #EF4444;
+            --warning: #e6ac48;
+            --repeat: #7C3AED;
+            --border: #374151;
+            --radius: 16px;
+        }
+
         * {
             margin: 0;
             padding: 0;
@@ -37,6 +57,7 @@
             height: 100vh;
             overflow: hidden;
             color: var(--text-main);
+            transition: background-color 0.3s ease, color 0.3s ease;
         }
 
         /* --- 2. SIDEBAR (PADRÃO NOVO) --- */
@@ -129,7 +150,7 @@
             display: flex;
             align-items: center;
             gap: 8px;
-            background: white;
+            background: var(--bg-white);
             border: 1px solid var(--border);
             padding: 10px 16px;
             border-radius: 8px;
@@ -163,7 +184,7 @@
             border-radius: 50px;
             border: 1px solid transparent;
             transition: 0.2s;
-            background: white;
+            background: var(--bg-white);
             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
         }
 
@@ -208,7 +229,7 @@
             top: 90px;
             right: 32px;
             width: 320px;
-            background: white;
+            background: var(--bg-white);
             padding: 24px;
             border-radius: 16px;
             box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.25);
@@ -303,7 +324,7 @@
             flex: 1;
             display: flex;
             align-items: center;
-            background: white;
+            background: var(--bg-white);
             border: 1px solid var(--border);
             border-radius: 8px;
             padding: 0 16px;
@@ -335,7 +356,7 @@
             padding: 10px 16px;
             border-radius: 8px;
             border: 1px solid var(--border);
-            background: white;
+            background: var(--bg-white);
             color: var(--text-main);
             font-weight: 500;
             cursor: pointer;
@@ -512,7 +533,7 @@
         }
 
         .modal-content {
-            background: white;
+            background: var(--bg-white);
             width: 100%;
             max-width: 500px;
             border-radius: 16px;
@@ -632,7 +653,7 @@
         }
 
         .btn-primary {
-            background: white;
+            background: var(--bg-white);
             border: 1px solid var(--border);
             color: var(--secondary);
         }
@@ -664,7 +685,7 @@
         }
 
         .modal-content {
-            background: white;
+            background: var(--bg-white);
             width: 90%;
             max-width: 500px;
             border-radius: 12px;
@@ -681,7 +702,40 @@
             background: #f9fafb;
         }
 
-        .close-btn {
+        /* ========================================= 
+           DARK MODE OVERRIDES
+           ========================================= */
+
+        html[data-theme="dark"] .card {
+            background: var(--bg-card);
+            border-color: var(--border);
+            color: var(--text-main);
+        }
+
+        html[data-theme="dark"] .btn-close-card {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+        }
+
+        html[data-theme="dark"] .btn-close-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--text-main);
+        }
+
+        html[data-theme="dark"] .modal-overlay {
+            background: rgba(0, 0, 0, 0.8);
+        }
+
+        html[data-theme="dark"] .modal-content {
+            background: var(--bg-card);
+            color: var(--text-main);
+            border-color: var(--border);
+        }
+
+        html[data-theme="dark"] hr {
+            border-color: var(--border);
+        }        .close-btn {
             background: none;
             border: none;
             font-size: 24px;
@@ -694,7 +748,7 @@
             position: absolute;
             right: 20px;
             top: 70px;
-            background: white;
+            background: var(--bg-white);
             border: 1px solid #ddd;
             padding: 20px;
             border-radius: 8px;

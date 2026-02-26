@@ -84,6 +84,7 @@ $rankingModal = $stmtRankingModal->fetchAll(PDO::FETCH_ASSOC);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EPI Guard | Dashboard Unificado</title>
+    <script src="../js/theme.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/dashboard.css">
@@ -790,7 +791,7 @@ $rankingModal = $stmtRankingModal->fetchAll(PDO::FETCH_ASSOC);
                     <svg viewBox="0 0 24 24">
                         <path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z" />
                     </svg>
-                    Exportar para Power BI
+                    Exportar para Excel, PDF
                 </button>
 
                 <div class="user-profile-trigger" id="profileTrigger" onclick="toggleInstructorCard()">

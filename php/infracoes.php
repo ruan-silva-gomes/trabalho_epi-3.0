@@ -62,6 +62,7 @@ try {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EPI Guard | Infrações</title>
+    <script src="../js/theme.js"></script>
     <link rel="stylesheet" href="../css/infracoes.css">
     <style>
         /* MANTIDO SEU CSS ORIGINAL */
@@ -273,7 +274,7 @@ try {
         <div class="gallery-container">
             <div class="grid-cards" id="cardsContainer">
                 <?php if (empty($infracoes)): ?>
-                    <p style="padding:20px; color:#666;">Nenhuma infração encontrada.</p>
+                    <p style="padding:20px; color: var(--text-muted);">Nenhuma infração encontrada.</p>
                 <?php else: ?>
                     <?php foreach ($infracoes as $item):
 
@@ -312,9 +313,9 @@ try {
                 style="position:absolute; right:10px; top:10px; border:none; background:transparent; font-size:24px; cursor:pointer;">&times;</button>
             <img src="" id="modalImg" class="full-image">
             <div style="text-align:left; width:100%;">
-                <h3 id="modalName" style="margin: 5px 0 0 0; color:#1f2937;">Nome</h3>
-                <p id="modalDesc" style="color:#dc2626; font-weight:bold; margin: 5px 0;">Infração</p>
-                <p id="modalTime" style="color:#666; font-size:14px; margin:0;">Horário</p>
+                <h3 id="modalName" style="margin: 5px 0 0 0; color: var(--text-main);">Nome</h3>
+                <p id="modalDesc" style="color: #ef4444; font-weight:bold; margin: 5px 0;">Infração</p>
+                <p id="modalTime" style="color: var(--text-muted); font-size:14px; margin:0;">Horário</p>
             </div>
             <button id="btnAssinar" class="btn-assinar">Assinar Ocorrência</button>
         </div>

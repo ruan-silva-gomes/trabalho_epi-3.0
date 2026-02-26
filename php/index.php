@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Login - EPI Guard</title>
+    <script src="../js/theme.js"></script>
     <link rel="stylesheet" href="../css/index.css">
 
     <style>

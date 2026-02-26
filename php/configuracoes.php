@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EPI GUARD | Configurações</title>
+    <script src="../js/theme.js"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="../css/configuracoes.css">
     <link rel="stylesheet" href="../css/dashboard.css">
@@ -254,12 +255,6 @@
                 alert(`Redirecionando para detalhes de: ${cardId}`);
                 // window.location.href = 'infracoes.php?filtro=' + cardId;
             }
-        }
-
-        // 2. Dark Mode
-        function toggleTheme() {
-            const isDark = document.getElementById('toggle-darkmode').checked;
-            document.body.setAttribute('data-theme', isDark ? 'dark' : 'light');
         }
 
         // 3. Visibilidade de Porcentagem

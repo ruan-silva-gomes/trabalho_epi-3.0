@@ -19,6 +19,7 @@
         }
 
         /* Dark Mode Override */
+        html[data-theme="dark"],
         [data-theme="dark"] {
             --bg-body: #111827;
             --bg-sidebar: #1f2937;
@@ -654,29 +655,24 @@
             }
         }
         /* =========================================================
-   AJUSTES FINOS PARA O DARK MODE
+/* AJUSTES FINOS PARA O DARK MODE */
    Corrige o contraste de badges, tags e botões
    ========================================================= */
 
-/* Escurece levemente o fundo principal para dar destaque aos cards */
-[data-theme="dark"] {
-    --bg-body: #0f172a; /* Azul muito escuro (slate-900) */
-    --bg-sidebar: #1e293b; /* slate-800 */
-    --bg-card: #1e293b;
-    --border-color: #334155; /* slate-700 */
-}
-
 /* Badges - Fundo translúcido e texto mais vibrante para leitura no escuro */
+html[data-theme="dark"] .badge.success,
 [data-theme="dark"] .badge.success {
     background: rgba(16, 185, 129, 0.15); /* Verde translúcido */
     color: #34d399; 
 }
 
+html[data-theme="dark"] .badge.danger,
 [data-theme="dark"] .badge.danger {
     background: rgba(239, 68, 68, 0.15); /* Vermelho translúcido */
     color: #f87171;
 }
 
+html[data-theme="dark"] .badge.critical-alert,
 [data-theme="dark"] .badge.critical-alert {
     background: rgba(220, 38, 38, 0.2);
     color: #fca5a5;
@@ -684,26 +680,31 @@
 }
 
 /* Tags de tempo e Avatar nas listas */
+html[data-theme="dark"] .time-tag,
 [data-theme="dark"] .time-tag {
     background: rgba(239, 68, 68, 0.15);
     color: #f87171;
 }
 
+html[data-theme="dark"] .avatar-circle,
 [data-theme="dark"] .avatar-circle {
     background: rgba(79, 70, 229, 0.2);
     color: #818cf8;
 }
 
 /* Toggle Switch - Escurece a base quando desativado no Dark Mode */
+html[data-theme="dark"] .slider,
 [data-theme="dark"] .slider {
     background-color: #475569; 
 }
 
+html[data-theme="dark"] .slider:before,
 [data-theme="dark"] .slider:before {
     background-color: #cbd5e1;
 }
 
 /* Hover dos cards - Borda interativa com a cor da marca */
+html[data-theme="dark"] .card.clickable:hover,
 [data-theme="dark"] .card.clickable:hover {
     border-color: var(--senai-red); /* Troquei para o vermelho SENAI para dar contraste no escuro */
 }
